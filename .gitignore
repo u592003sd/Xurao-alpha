@@ -6,3 +6,8 @@ Xurao-α-backups
 fp-info-cache
 fp-lib-table
 sym-lib-table
+
+# Ignore Hat Template Library Import Files:
+Xurao-α_PCBHat_Template/fp-info-cache
+Xurao-α_PCBHat_Template/fp-lib-table
+Xurao-α_PCBHat_Template/sym-lib-table
